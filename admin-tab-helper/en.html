@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Admin Tab Helper (Local)</title>
+<link rel="alternate" hreflang="ja" href="ja.html">
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--mut:#555;--line:#ddd;--link:#0b57d0}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--mut:#aaa;--line:#333;--link:#8ab4f8}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 system-ui,"Segoe UI","Hiragino Sans","Yu Gothic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+a{color:var(--link)}.mut{color:var(--mut)}code{font-size:.92em}
+</style>
+</head>
+<body>
+<main>
+<p><a href="ja.html">日本語</a> | English</p>
+<h1>Privacy Policy &mdash; Admin Tab Helper (Local)</h1>
+<p class="mut">Last updated: 2026-12-01 (extension version 1.0.0)</p>
+
+<h2>1. Scope</h2>
+<p>This policy applies to the Microsoft Edge extension "Admin Tab Helper (Local)" (the "Extension"). The Extension is a utility for a business operator's internal operations. The store listing may be set to "Hidden" (not shown in search, but installable by anyone who has the link), so it should not be regarded as a closed or non-public distribution. It lets a companion program that runs on the same PC read, and, only after explicit approvals, operate, the operator's own web administration pages (https://*.rms.rakuten.co.jp/) in a dedicated browser tab.</p>
+
+<h2>2. Summary</h2>
+<ul>
+<li>The Extension itself does not send data to the developer, to any server on the internet, or to any third party. The only destination the Extension itself connects to is a program on the same PC, reached via 127.0.0.1 (localhost).</li>
+<li>This does not mean the pages never communicate with the website. When the operator approves an administration action (for example a save or a file upload), the page in the dedicated tab communicates with the Rakuten administration site in the ordinary way, as it would if the operator performed the action manually. That is communication between the operator's browser and the site the operator is already using; it is not a transmission by the Extension to the developer or a third party.</li>
+<li>The developer does not sell, rent, share or transfer user data, and does not use it for advertising, profiling, creditworthiness or lending decisions, or any purpose unrelated to the Extension's single purpose.</li>
+<li>The Extension has no sign-in automation. It does not read, store or enter passwords, and does not read cookies.</li>
+</ul>
+
+<h2>3. What the Extension can access</h2>
+<p>Only in the dedicated tabs that the Extension itself creates (other tabs are not read, changed or closed), and only on https://*.rms.rakuten.co.jp/:</p>
+<ul>
+<li>Page content shown in the tab: visible text, tables, and the structure of forms and fields. Depending on the page the operator opens, this may include personal information of the operator's customers, order and payment-related information, and messages or inquiries.</li>
+<li>Values typed into page fields and files set into upload fields, when the local program asks for it and only after the operator's approvals.</li>
+<li>The URL and loading state of the dedicated tab, and the actions the Extension performs in that tab (clicks, input, navigation).</li>
+<li>Request metadata of the dedicated tab: HTTP method, host and path without query string, status code and error. Request and response bodies, headers and cookies are not recorded.</li>
+<li>Values of password, hidden and file inputs are not read (only their length).</li>
+</ul>
+
+<h2>4. Where the data goes</h2>
+<ul>
+<li>The information above is passed to a companion program on the same PC through a local connection to 127.0.0.1 (port 18484). The companion program is run by the person who installed the Extension. The Extension does not transmit the information to any other destination. Ordinary communication between the administration page and the Rakuten site, including what an approved save or upload sends to that site, is separate from this and is the same as when the operator uses the site manually.</li>
+<li>What the companion program does with the information (for example, saving files or logs on the PC) is decided by that program and its operator and is outside the Extension. The developer's own companion program is not designed to send data over the internet; this policy does not extend to other programs a user may connect.</li>
+</ul>
+
+<h2>5. What the Extension stores</h2>
+<ul>
+<li>Extension local storage: a randomly generated shared secret used only to authenticate the connection to the local program. It is not a user password or an account credential.</li>
+<li>Extension session storage (cleared when the browser closes): identifiers of the dedicated tabs, single-use approval identifiers, and a short diagnostic log of request metadata (see section 3).</li>
+<li>The Extension does not store page content, field values or files.</li>
+<li>Uninstalling the Extension removes the Extension's storage. The matching secret kept by the companion program on the PC is not removed by uninstalling and must be deleted by the operator.</li>
+</ul>
+
+<h2>6. Permissions</h2>
+<p><code>tabs</code> (create and identify the dedicated tab, read its URL), <code>scripting</code> (inject the bundled script into the dedicated tab only), <code>storage</code>, <code>alarms</code> (reconnect to the local program), <code>webRequest</code> (observe-only metadata of the dedicated tab), <code>webNavigation</code> (identify windows opened by the dedicated tab), and host access to https://*.rms.rakuten.co.jp/* only. The Extension does not load or run remote code.</p>
+
+<h2>7. Safety controls (not a guarantee)</h2>
+<p>Every connection starts in a read-only (locked) state. Unlocking requires an authenticated command, and saving or submitting requires a further single-use approval. A page write guard blocks unapproved network writes, but it cannot stop every kind of write (for example delayed writes, WebSocket traffic or image beacons). Complete protection is therefore not guaranteed.</p>
+
+<h2>8. Children</h2>
+<p>The Extension is not directed to children.</p>
+
+<h2>9. Changes</h2>
+<p>If the Extension's data handling changes, this page will be updated and the "Last updated" date changed.</p>
+
+<h2>10. Contact</h2>
+<p>Please open an issue here: <a href="https://github.com/local-admin-tools/extension-policies/issues">https://github.com/local-admin-tools/extension-policies/issues</a></p>
+<p class="mut">Please do not post personal information, credentials, order information or customer data in public issues.</p>
+</main>
+</body>
+</html>
